@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Frontend only: no server functions, database or external API calls. Why: the user wants a setup-free student demo.
+- Tool logic lives in pure, tested modules in `src/lib` (one per tool, plus `prompts.ts` for the structured prompt templates); routes only handle UI state. Why: keeps the simulated generators unit-testable (`src/test/generators.test.ts`).
+- Persisted UI state goes through `useLocalStorage` (reads after mount). Why: avoids SSR hydration mismatches.
