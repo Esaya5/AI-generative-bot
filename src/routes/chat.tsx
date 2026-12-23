@@ -16,9 +16,9 @@ export const Route = createFileRoute("/chat")({
   head: () => ({
     meta: [
       { title: "AI Chatbot Interface – AI Workplace Productivity Assistant" },
-      { name: "description", content: "Chat with a simulated workplace assistant about emails, meetings, planning and research." },
+      { name: "description", content: "Chat with a workplace assistant about emails, meetings, planning and research." },
       { property: "og:title", content: "AI Chatbot Interface" },
-      { property: "og:description", content: "Chat with a simulated workplace assistant about emails, meetings, planning and research." },
+      { property: "og:description", content: "Chat with a workplace assistant about emails, meetings, planning and research." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -96,7 +96,6 @@ function ChatPage() {
             </span>
             <div className="min-w-0">
               <p className="truncate text-sm font-semibold text-foreground">Workplace Assistant</p>
-              <p className="truncate text-xs text-muted-foreground">Simulated replies · generated locally</p>
             </div>
           </div>
           <Button
@@ -161,7 +160,6 @@ function ChatPage() {
                   </div>
                   {!isUser && (
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="text-[11px] font-medium text-muted-foreground">Simulated AI output</span>
                       <CopyButton text={message.text} />
                       {message.link && (
                         <Button asChild variant="secondary" size="sm" className="rounded-full">

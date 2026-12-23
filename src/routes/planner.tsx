@@ -15,7 +15,6 @@ import {
   PromptDetails,
   SaveButton,
   Segmented,
-  SimulatedBadge,
   ToolHeader,
   useSimulatedRun,
 } from "@/components/tool-shell";
@@ -302,7 +301,6 @@ function PlannerPage() {
         <Panel
           title="Prioritized schedule"
           description="Edit names and durations, and tick tasks off as you go."
-          action={plan && !loading ? <SimulatedBadge /> : undefined}
           className="lg:col-span-3"
         >
           {loading ? (

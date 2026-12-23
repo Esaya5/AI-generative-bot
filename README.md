@@ -61,7 +61,7 @@ npm test
 
 ## Responsible AI
 
-This demonstration generates simulated responses locally using templates and user input. It does not require a live AI API key. Outputs can be inaccurate or incomplete. Review them before professional use and avoid entering sensitive or confidential information. Saved outputs remain in the current browser's storage. Verify research independently.
+Outputs can be inaccurate or incomplete. Review them before professional use and avoid entering sensitive or confidential information. Saved outputs remain in the current browser's storage. Verify research independently.
 
 ## Team members
 

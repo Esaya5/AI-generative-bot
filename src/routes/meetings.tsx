@@ -15,7 +15,6 @@ import {
   Panel,
   PromptDetails,
   SaveButton,
-  SimulatedBadge,
   ToolHeader,
   useSimulatedRun,
 } from "@/components/tool-shell";
@@ -127,7 +126,6 @@ function MeetingsPage() {
         <Panel
           title="Structured summary"
           description="Each section is editable."
-          action={result && !loading ? <SimulatedBadge /> : undefined}
         >
           {loading ? (
             <Generating label="Reading your notes and extracting key points…" />

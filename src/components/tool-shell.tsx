@@ -85,19 +85,6 @@ export function ToolHeader({ tool, onSample }: { tool: ToolInfo; onSample: () =>
   );
 }
 
-export function SimulatedBadge({ className }: { className?: string }) {
-  return (
-    <span
-      className={cn(
-        "inline-flex items-center gap-1.5 rounded-full border border-primary/20 bg-accent px-2.5 py-1 text-[11px] font-semibold tracking-wide text-accent-foreground uppercase",
-        className,
-      )}
-    >
-      <Sparkles className="size-3" aria-hidden /> Simulated AI output
-    </span>
-  );
-}
-
 export function Panel({
   title,
   description,
@@ -280,7 +267,7 @@ export function PromptDetails({ prompt }: { prompt: StructuredPrompt }) {
         <span className="min-w-0">
           <span className="block font-display text-base font-semibold text-foreground">Prompt Details</span>
           <span className="block text-sm text-muted-foreground">
-            The structured prompt built from your inputs, shown for learning and assessment.
+            The structured prompt built from your inputs.
           </span>
         </span>
         <ChevronDown className={cn("size-5 shrink-0 text-muted-foreground transition-transform", open && "rotate-180")} aria-hidden />

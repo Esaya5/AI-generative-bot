@@ -147,9 +147,6 @@ function RootComponent() {
               <header className="sticky top-0 z-20 flex h-14 items-center gap-3 border-b border-border bg-background/85 px-3 backdrop-blur-md sm:px-5">
                 <SidebarTrigger aria-label="Toggle navigation" className="size-9 rounded-lg text-accent-foreground" />
                 <HeaderTitle />
-                <span className="ml-auto hidden shrink-0 rounded-full border border-primary/20 bg-accent px-2.5 py-1 text-[11px] font-semibold text-accent-foreground sm:inline-block">
-                  Simulated demo · runs in your browser
-                </span>
               </header>
               <main className="flex-1">
                 <Outlet />

@@ -15,7 +15,6 @@ import {
   Panel,
   PromptDetails,
   SaveButton,
-  SimulatedBadge,
   ToolHeader,
   useSimulatedRun,
 } from "@/components/tool-shell";
@@ -142,7 +141,6 @@ function ResearchPage() {
         <Panel
           title="Research brief"
           description="Each section is editable."
-          action={result && !loading ? <SimulatedBadge /> : undefined}
         >
           {loading ? (
             <Generating label="Structuring your research brief…" />

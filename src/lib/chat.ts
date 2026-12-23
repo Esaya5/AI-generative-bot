@@ -176,19 +176,19 @@ export function replyTo(message: string): ChatReply {
     case "greeting":
       return {
         intent,
-        text: "Hello! I'm a simulated workplace assistant running entirely in your browser. I can help you draft emails, summarise meeting notes, plan your tasks or structure a research topic. What would you like to work on?",
+        text: "Hello! I'm your workplace assistant. I can help you draft emails, summarise meeting notes, plan your tasks or structure a research topic. What would you like to work on?",
       };
     case "thanks":
       return { intent, text: "You're welcome! Remember to review anything I produce before using it at work. Is there anything else you'd like help with?" };
     case "help":
       return {
         intent,
-        text: "Here is what I can do in this demo:\n\n• Emails — “Write a formal email to Priya about the Q3 report deadline”\n• Meetings — “Summarize these notes: …”\n• Planning — “Plan my day: task one, task two, task three”\n• Research — “Help me research hybrid work”\n\nMy replies are generated locally from templates, not by a live AI model.",
+        text: "Here is what I can do:\n\n• Emails — “Write a formal email to Priya about the Q3 report deadline”\n• Meetings — “Summarize these notes: …”\n• Planning — “Plan my day: task one, task two, task three”\n• Research — “Help me research hybrid work”",
       };
     default:
       return {
         intent,
-        text: `I'm a simulated assistant focused on workplace tasks, so I can't give a real answer to “${stripEnd(message).slice(0, 120)}”. Try asking me to write an email, summarise meeting notes, plan your tasks or outline a research topic — or pick one of the suggested prompts.`,
+        text: `I'm focused on workplace tasks, so I can't help with “${stripEnd(message).slice(0, 120)}”. Try asking me to write an email, summarise meeting notes, plan your tasks or outline a research topic — or pick one of the suggested prompts.`,
       };
   }
 }

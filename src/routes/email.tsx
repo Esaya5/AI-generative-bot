@@ -16,7 +16,6 @@ import {
   PromptDetails,
   SaveButton,
   Segmented,
-  SimulatedBadge,
   ToolHeader,
   useSimulatedRun,
 } from "@/components/tool-shell";
@@ -167,7 +166,6 @@ function EmailPage() {
         <Panel
           title="Generated email"
           description="Edit anything before you copy it."
-          action={state.generated && !loading ? <SimulatedBadge /> : undefined}
         >
           {loading ? (
             <Generating label="Composing your email from the template…" />

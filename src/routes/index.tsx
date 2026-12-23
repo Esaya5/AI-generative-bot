@@ -35,7 +35,7 @@ const STEPS = [
   },
   {
     title: "Generate, edit and copy",
-    text: "Review the simulated output, edit it in place, then copy or save it.",
+    text: "Review the output, edit it in place, then copy or save it.",
   },
 ];
 
@@ -168,7 +168,6 @@ function Dashboard() {
           <p className="mt-2 text-sm leading-relaxed text-foreground">{DISCLAIMER}</p>
           <ul className="mt-4 space-y-2.5 text-sm text-muted-foreground">
             {[
-              "This is a demonstration. Outputs are simulated locally from templates and your own inputs, not produced by a live AI model.",
               "Nothing you type leaves your browser. Saved items are stored only on this device.",
               "The research tool never invents sources or citations.",
             ].map((point) => (

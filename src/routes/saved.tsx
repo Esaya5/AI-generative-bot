@@ -47,7 +47,7 @@ function SavedPage() {
           <div className="min-w-0">
             <h1 className="text-2xl font-bold text-foreground sm:text-[1.7rem]">Saved Outputs</h1>
             <p className="mt-1 text-sm text-muted-foreground">
-              Simulated outputs you chose to keep. They are stored only in this browser.
+              Outputs you chose to keep. They are stored only in this browser.
             </p>
           </div>
         </div>
@@ -116,7 +116,7 @@ function SavedPage() {
                     <div className="min-w-0">
                       <h2 className="truncate text-base font-semibold text-foreground">{item.title}</h2>
                       <p className="text-xs text-muted-foreground">
-                        {tool.title} · {new Date(item.createdAt).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })} · Simulated AI output
+                        {tool.title} · {new Date(item.createdAt).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}
                       </p>
                     </div>
                   </div>

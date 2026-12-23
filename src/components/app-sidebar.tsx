@@ -1,10 +1,9 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Bookmark, LayoutDashboard, ShieldCheck, Sparkles } from "lucide-react";
+import { Bookmark, LayoutDashboard, Sparkles } from "lucide-react";
 
 import {
   Sidebar,
   SidebarContent,
-  SidebarFooter,
   SidebarGroup,
   SidebarGroupContent,
   SidebarGroupLabel,
@@ -97,17 +96,6 @@ export function AppSidebar() {
           </SidebarGroupContent>
         </SidebarGroup>
       </SidebarContent>
-
-      {!collapsed && (
-        <SidebarFooter className="p-3 group-data-[collapsible=icon]:hidden">
-          <div className="bg-gradient-soft rounded-xl border border-sidebar-border p-3 text-xs leading-relaxed text-muted-foreground">
-            <p className="mb-1 flex items-center gap-1.5 font-semibold text-accent-foreground">
-              <ShieldCheck className="size-3.5" aria-hidden /> Simulated demo
-            </p>
-            Outputs are generated locally from templates. No live AI model is used.
-          </div>
-        </SidebarFooter>
-      )}
     </Sidebar>
   );
 }
