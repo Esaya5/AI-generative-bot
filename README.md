@@ -35,8 +35,8 @@ Open the [Lovable project](https://lovable.dev/projects/f6bdcd8a-eb84-4baa-81a0-
 Install Node.js and npm, then run
 
 ```bash
-git clone https://github.com/Esaya5/AI-generative-bot.git
-cd AI-generative-bot
+git clone https://github.com/Esaya5/AI-Assistant.git
+cd AI-Assistant
 npm install
 npm run dev
 ```
