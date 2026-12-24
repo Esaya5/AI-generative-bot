@@ -65,5 +65,5 @@ Outputs can be inaccurate or incomplete. Review them before professional use and
 
 ## Team members
 
-- Esaya5 — GitHub repository owner
+- Esaya5 — https://orbit-office-copilot.lovable.app
 
