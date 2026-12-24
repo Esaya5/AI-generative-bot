@@ -4,7 +4,6 @@ import { useState } from "react";
 
 import {
   CopyButton,
-  Disclaimer,
   EditableSection,
   EmptyOutput,
   FieldError,
@@ -177,7 +176,6 @@ function ResearchPage() {
       </div>
 
       <PromptDetails prompt={promptTemplates.research(state)} />
-      <Disclaimer />
     </PageContainer>
   );
 }

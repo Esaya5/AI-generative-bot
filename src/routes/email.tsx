@@ -4,7 +4,6 @@ import { useState } from "react";
 
 import {
   CopyButton,
-  Disclaimer,
   EditableSection,
   EmptyOutput,
   FieldError,
@@ -208,7 +207,6 @@ function EmailPage() {
       </div>
 
       <PromptDetails prompt={promptTemplates.email(state)} />
-      <Disclaimer />
     </PageContainer>
   );
 }

@@ -4,7 +4,6 @@ import { useState } from "react";
 
 import {
   CopyButton,
-  Disclaimer,
   EmptyOutput,
   FieldError,
   fieldClass,
@@ -449,7 +448,6 @@ function PlannerPage() {
       </div>
 
       <PromptDetails prompt={promptTemplates.planner(state.tasks, state.mode, state.hours, state.start)} />
-      <Disclaimer />
     </PageContainer>
   );
 }

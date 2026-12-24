@@ -1,9 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Bookmark, CheckCircle2, MessagesSquare, PencilLine, ShieldAlert, Sparkles } from "lucide-react";
+import { ArrowRight, Bookmark, MessagesSquare, PencilLine, Sparkles } from "lucide-react";
 
 import { PageContainer } from "@/components/tool-shell";
 import { Button } from "@/components/ui/button";
-import { DISCLAIMER, TOOLS } from "@/lib/tools";
+import { TOOLS } from "@/lib/tools";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/")({
@@ -116,8 +116,8 @@ function Dashboard() {
         </div>
       </section>
 
-      <div className="mt-10 grid gap-5 lg:grid-cols-5">
-        <section aria-labelledby="quick-start-heading" className="surface p-6 lg:col-span-3">
+      <div className="mt-10">
+        <section aria-labelledby="quick-start-heading" className="surface p-6">
           <h2 id="quick-start-heading" className="text-xl font-bold text-foreground">
             Quick start
           </h2>
@@ -153,30 +153,6 @@ function Dashboard() {
               ))}
             </ul>
           </div>
-        </section>
-
-        <section
-          aria-labelledby="responsible-heading"
-          className="flex flex-col rounded-[calc(var(--radius)+4px)] border border-warning/30 bg-warning/8 p-6 lg:col-span-2"
-        >
-          <span className="inline-flex size-11 items-center justify-center rounded-2xl bg-card text-warning shadow-card">
-            <ShieldAlert className="size-5" aria-hidden />
-          </span>
-          <h2 id="responsible-heading" className="mt-4 text-xl font-bold text-foreground">
-            Responsible AI notice
-          </h2>
-          <p className="mt-2 text-sm leading-relaxed text-foreground">{DISCLAIMER}</p>
-          <ul className="mt-4 space-y-2.5 text-sm text-muted-foreground">
-            {[
-              "Nothing you type leaves your browser. Saved items are stored only on this device.",
-              "The research tool never invents sources or citations.",
-            ].map((point) => (
-              <li key={point} className="flex gap-2">
-                <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-success" aria-hidden />
-                <span>{point}</span>
-              </li>
-            ))}
-          </ul>
         </section>
       </div>
     </PageContainer>

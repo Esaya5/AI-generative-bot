@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Bookmark, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 
-import { CopyButton, Disclaimer, PageContainer } from "@/components/tool-shell";
+import { CopyButton, PageContainer } from "@/components/tool-shell";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -143,8 +143,6 @@ function SavedPage() {
           })}
         </ul>
       )}
-
-      <Disclaimer />
     </PageContainer>
   );
 }

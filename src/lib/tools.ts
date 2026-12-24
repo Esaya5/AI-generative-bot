@@ -63,6 +63,3 @@ export function getTool(id: ToolInfo["id"]): ToolInfo {
   if (!tool) throw new Error(`Unknown tool: ${id}`);
   return tool;
 }
-
-export const DISCLAIMER =
-  "AI-generated content may contain inaccuracies. Review outputs before using them professionally. Avoid entering sensitive or confidential information.";

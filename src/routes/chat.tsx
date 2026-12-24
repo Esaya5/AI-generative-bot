@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Bot, SendHorizontal, Sparkles, Trash2, User } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
-import { CopyButton, Disclaimer, PageContainer, PromptDetails, ToolHeader } from "@/components/tool-shell";
+import { CopyButton, PageContainer, PromptDetails, ToolHeader } from "@/components/tool-shell";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { useLocalStorage } from "@/hooks/use-local-storage";
@@ -256,7 +256,6 @@ function ChatPage() {
       </section>
 
       <PromptDetails prompt={prompt} />
-      <Disclaimer />
     </PageContainer>
   );
 }

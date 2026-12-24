@@ -6,7 +6,6 @@ import {
   Copy,
   FlaskConical,
   Loader2,
-  ShieldAlert,
   Sparkles,
   Wand2,
   type LucideIcon,
@@ -17,7 +16,7 @@ import { Button } from "@/components/ui/button";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 import { useSaved } from "@/hooks/use-saved";
 import { renderPrompt, type StructuredPrompt } from "@/lib/prompts";
-import { DISCLAIMER, type ToolInfo } from "@/lib/tools";
+import type { ToolInfo } from "@/lib/tools";
 import { cn } from "@/lib/utils";
 
 export async function copyText(text: string): Promise<boolean> {
@@ -309,21 +308,6 @@ export function PromptDetails({ prompt }: { prompt: StructuredPrompt }) {
         </div>
       </CollapsibleContent>
     </Collapsible>
-  );
-}
-
-export function Disclaimer({ className }: { className?: string }) {
-  return (
-    <aside
-      aria-label="Responsible AI notice"
-      className={cn(
-        "mt-6 flex items-start gap-3 rounded-xl border border-warning/30 bg-warning/8 px-4 py-3 text-sm text-foreground",
-        className,
-      )}
-    >
-      <ShieldAlert className="mt-0.5 size-4 shrink-0 text-warning" aria-hidden />
-      <p className="leading-relaxed">{DISCLAIMER}</p>
-    </aside>
   );
 }
 

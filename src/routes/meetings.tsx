@@ -4,7 +4,6 @@ import { useState } from "react";
 
 import {
   CopyButton,
-  Disclaimer,
   EditableSection,
   EmptyOutput,
   FieldError,
@@ -157,7 +156,6 @@ function MeetingsPage() {
       </div>
 
       <PromptDetails prompt={promptTemplates.meeting(state.notes)} />
-      <Disclaimer />
     </PageContainer>
   );
 }
